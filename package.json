@@ -11,8 +11,8 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@types/bun": "latest",
-    "@types/chrome": "^0.3.9"
+    "@types/chrome": "^0.3.10"
   }
 }
